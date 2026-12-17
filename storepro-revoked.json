@@ -1,6 +1,6 @@
 {
   "format": "rev1",
-  "kid": "d9bf657d",
-  "payload": "eyJmb3JtYXRWZXJzaW9uIjoxLCJwcm9kdWN0Ijoic3RvcmVwcm8iLCJraWQiOiJkOWJmNjU3ZCIsInNlcSI6MywiaXNzdWVkQXQiOiIyMDI2LTEyLTA1VDAxOjI5OjI0LjYyN1oiLCJyZXZva2VkIjpbImY2OGViZGQyLTAyZDItNDkwYy1iNDQyLWY2ZjU5NWYyOTRjYyJdfQ",
-  "sig": "hmzuu5imkW6yFXTD47xH-KUZF0-_78ILNj2K95D6GXGIYcYSasdYcmlOiaAVaZpzwSX976KlFEozQCHS7kqIAw"
+  "kid": "53c14891",
+  "payload": "eyJmb3JtYXRWZXJzaW9uIjoxLCJwcm9kdWN0Ijoic3RvcmVwcm8iLCJraWQiOiI1M2MxNDg5MSIsInNlcSI6MSwiaXNzdWVkQXQiOiIyMDI2LTEyLTE3VDAzOjM2OjE5LjYyNVoiLCJyZXZva2VkIjpbXX0",
+  "sig": "OKzRye5qIdH0Q5vuzj5HUkpBWfJsHAakIqxwJdluYGpOWtG9usznKR9ShWSqhsDGvG1Pp21mnBu2ELls0RRQAw"
 }
